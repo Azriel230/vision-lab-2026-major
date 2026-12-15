@@ -1,0 +1,13 @@
+distance,id_a,id_b,split_a,split_b
+11,Bengal_158,Abyssinian_65,train,test
+12,Bengal_52,Bengal_116,test,train
+12,beagle_165,Abyssinian_65,train,test
+13,Bengal_160,Bengal_158,train,train
+14,Bengal_160,Abyssinian_65,train,test
+14,beagle_163,Bengal_171,train,train
+14,pug_195,pug_108,test,validation
+15,beagle_16,Bengal_160,train,train
+15,beagle_186,Abyssinian_154,validation,train
+15,beagle_87,Abyssinian_158,test,train
+15,beagle_78,beagle_107,test,validation
+15,pug_188,Abyssinian_179,train,validation

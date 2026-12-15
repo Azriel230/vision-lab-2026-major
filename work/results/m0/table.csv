@@ -1,0 +1,3 @@
+method,split,n,balanced_accuracy
+constant,validation,40,0.25
+pixels16-logreg,validation,40,0.275

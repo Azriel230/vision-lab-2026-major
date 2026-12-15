@@ -2,12 +2,12 @@
   "python": "3.12.10",
   "platform": "Windows-11-10.0.26200-SP0",
   "packages": {
-    "numpy": "2.5.5",
+    "numpy": "2.5.4",
     "pillow": "12.3.0",
     "scikit-learn": "1.10.0",
     "scikit-image": "0.26.0",
-    "torch": "2.15.0",
-    "torchvision": "0.29.2",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
     "transformers": "5.27.1",
     "opencv-python-headless": "5.1.0.95",
     "opencv-python": null

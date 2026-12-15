@@ -1,0 +1,59 @@
+{
+  "train": {
+    "image": [
+      8,
+      3,
+      64,
+      64
+    ],
+    "label": [
+      8
+    ],
+    "mask": [
+      8,
+      64,
+      64
+    ],
+    "ids": [
+      "Abyssinian_116",
+      "Abyssinian_100",
+      "Abyssinian_158",
+      "Abyssinian_117",
+      "Abyssinian_109",
+      "Abyssinian_196",
+      "Abyssinian_138",
+      "Abyssinian_127"
+    ],
+    "checked": 120
+  },
+  "validation": {
+    "image": [
+      8,
+      3,
+      64,
+      64
+    ],
+    "label": [
+      8
+    ],
+    "mask": [
+      8,
+      64,
+      64
+    ],
+    "ids": [
+      "Abyssinian_112",
+      "Abyssinian_159",
+      "Abyssinian_10",
+      "Abyssinian_176",
+      "Abyssinian_139",
+      "Abyssinian_166",
+      "Abyssinian_125",
+      "Abyssinian_179"
+    ],
+    "checked": 40
+  },
+  "manifest_sha256": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "repeat_equal": true,
+  "utc": "2026-12-15T15:29:21.625076+00:00"
+}

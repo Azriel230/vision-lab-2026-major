@@ -129,7 +129,7 @@ def write_manifest(rows, path, metadata):
     writer = csv.DictWriter(out, fieldnames=FIELDS, lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
-    path.write_text(out.getvalue(), encoding="utf-8")
+    path.write_text(out.getvalue(), encoding="utf-8", newline="\n")
     sidecar = {**metadata, "manifest_sha256": digest(path), "n": len(rows)}
     path.with_suffix(".json").write_text(json.dumps(sidecar, indent=2) + "\n", encoding="utf-8")
     return sidecar

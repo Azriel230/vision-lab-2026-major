@@ -1,0 +1,12 @@
+{
+  "mode": "compact",
+  "seed": 2026,
+  "batch_size": 8,
+  "excluded": ["Abyssinian_99", "Abyssinian_45", "Abyssinian_105", "Abyssinian_107", "beagle_164", "pug_106", "pug_111", "pug_183"],
+  "exclusion_reason": "Conservative visual series audit before final M0. See work/reports/AUDIT.md.",
+  "source_groups": {
+    "Bengal_14": "Bengal_14_16", "Bengal_16": "Bengal_14_16",
+    "beagle_131": "beagle_131_133", "beagle_133": "beagle_131_133",
+    "pug_105": "pug_105_107", "pug_107": "pug_105_107"
+  }
+}

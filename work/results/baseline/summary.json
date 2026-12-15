@@ -3,14 +3,14 @@
   "split": "validation",
   "n_train": 120,
   "n_eval": 40,
-  "balanced_accuracy": 0.35,
+  "balanced_accuracy": 0.275,
   "constant_balanced_accuracy": 0.25,
   "confusion_matrix": [
     [
       3,
-      4,
+      5,
       2,
-      1
+      0
     ],
     [
       2,
@@ -21,14 +21,14 @@
     [
       0,
       5,
-      2,
-      3
+      1,
+      4
     ],
     [
-      2,
-      2,
+      3,
+      3,
       0,
-      6
+      4
     ]
   ],
   "class_ids": [
@@ -37,7 +37,7 @@
     2,
     3
   ],
-  "train_seconds": 0.041657100000520586,
+  "train_seconds": 0.04141909999816562,
   "C": 1,
-  "manifest_sha256": "e5866faaa1dba532f8b36c14b21f492e4a61013a086328b95d6c1ce6899cc320"
+  "manifest_sha256": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9"
 }

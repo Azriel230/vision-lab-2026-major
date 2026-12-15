@@ -1,4 +1,28 @@
 {
+  "config": {
+    "mode": "compact",
+    "seed": 2026,
+    "batch_size": 8,
+    "excluded": [
+      "Abyssinian_99",
+      "Abyssinian_45",
+      "Abyssinian_105",
+      "Abyssinian_107",
+      "beagle_164",
+      "pug_106",
+      "pug_111",
+      "pug_183"
+    ],
+    "exclusion_reason": "Conservative visual series audit before final M0. See work/reports/AUDIT.md.",
+    "source_groups": {
+      "Bengal_14": "Bengal_14_16",
+      "Bengal_16": "Bengal_14_16",
+      "beagle_131": "beagle_131_133",
+      "beagle_133": "beagle_131_133",
+      "pug_105": "pug_105_107",
+      "pug_107": "pug_105_107"
+    }
+  },
   "mode": "compact",
   "seed": 2026,
   "classes": [
@@ -7,7 +31,16 @@
     "beagle",
     "pug"
   ],
-  "excluded": [],
-  "manifest_sha256": "e5866faaa1dba532f8b36c14b21f492e4a61013a086328b95d6c1ce6899cc320",
+  "excluded": [
+    "Abyssinian_99",
+    "Abyssinian_45",
+    "Abyssinian_105",
+    "Abyssinian_107",
+    "beagle_164",
+    "pug_106",
+    "pug_111",
+    "pug_183"
+  ],
+  "manifest_sha256": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
   "n": 240
 }

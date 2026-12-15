@@ -47,5 +47,18 @@ Desktop.ini
 *.npz
 *.npy
 
-# Keep source notebooks, manifests, result tables/figures and starter.zip tracked.
-# Do not ignore work/results/ as a whole, or all CSV, JSON, PNG and ZIP files.
+# Local study material, editor settings and transfer bundles
+/cheatsheets/
+/reference/
+/colleague.zip
+/work/M0_review.zip
+/work/results/m0/original/
+/work/results/m0/near.png
+
+# Legacy local notes from M0 v1
+/START.md
+/TEAM.md
+/NOBARA.md
+/WINDOWS11.md
+/work/theory/
+/work/reports/M0_NOTES.md
