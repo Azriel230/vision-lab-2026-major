@@ -1,0 +1,520 @@
+{
+  "config": {
+    "seed": 17,
+    "batch_size": 32,
+    "epochs": 10,
+    "lr": 0.001,
+    "max_shift_percent": 5,
+    "eval_percent": [
+      0,
+      5,
+      10
+    ],
+    "max_loss_fraction": 0.1,
+    "debug_steps": 300,
+    "forecast": "Ожидаем около +2,5 п.п. в пользу обучения со сдвигами. Модель видит объект в разных позициях и может меньше зависеть от его положения в кадре.",
+    "revision": "Нулевая или отрицательная разность ослабит предположение о пользе этой политики при данном бюджете. Проверим влияние серой полосы и потери объекта."
+  },
+  "manifest_sha256": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "before_sha256": "de0040909bc8187fa19b063fa787425920f72156d6363c63380d2d4b58a4a0d4",
+  "started": "2026-12-18T16:44:59.313758+00:00",
+  "torch": "2.11.0+cu128",
+  "python": "3.12.10",
+  "platform": "Windows",
+  "numpy": "2.5.4",
+  "pillow": "12.3.0",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 4070",
+  "parameters": 6164,
+  "debug": {
+    "step": 110,
+    "loss": 0.0817427784204483,
+    "accuracy": 1.0
+  },
+  "debug_ids": [
+    "Abyssinian_116",
+    "Abyssinian_100",
+    "Bengal_106",
+    "Bengal_178",
+    "beagle_192",
+    "beagle_189",
+    "pug_192",
+    "pug_160"
+  ],
+  "debug_20_seconds": 0.33509570000023814,
+  "spatial": {
+    "translation": [
+      {
+        "stride": 1,
+        "input_dx": 1,
+        "output_dx": 1,
+        "inner_max": 0.0,
+        "edge_max": 324.0
+      },
+      {
+        "stride": 2,
+        "input_dx": 2,
+        "output_dx": 1,
+        "inner_max": 0.0,
+        "edge_max": 0.0
+      },
+      {
+        "stride": 2,
+        "input_dx": 1,
+        "output_dx": 0,
+        "inner_max": 6.0,
+        "edge_max": 1157.0
+      },
+      {
+        "stride": 2,
+        "input_dx": 1,
+        "output_dx": 1,
+        "inner_max": 6.0,
+        "edge_max": 294.0
+      }
+    ],
+    "pool": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "baseline": 0.275,
+  "models": {
+    "cnn-plain": {
+      "seconds": 0.11857050000253366,
+      "steps": 40,
+      "bytes": 85391,
+      "inference_ms": 0.2909500035457313,
+      "sha256": "249c26ece76b6d1888ca9a9165a73e55d783a37be88b8bbc06c8683ebfc199fe"
+    },
+    "cnn-shift": {
+      "seconds": 1.00106550000055,
+      "steps": 40,
+      "bytes": 85391,
+      "inference_ms": 0.27055000100517645,
+      "sha256": "c6179a8b0cc7a479f1f4fa139847d9ffe283805edad1932455f1b66ff0d12de2"
+    }
+  },
+  "order_sha256": "b3858b87761ccc22e8fcd63760d48fc71bebfbc472533ecddcada362cc5301c8",
+  "scores": {
+    "common": {
+      "n": 39,
+      "sources": 38,
+      "hash": "b394768b095ce061d5af946494ebdf435d3412ebe9725064b82d936b458ab98d",
+      "cnn-plain": [
+        {
+          "level": 0,
+          "ba": 0.23333333333333334,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        },
+        {
+          "level": 5,
+          "ba": 0.23333333333333334,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        },
+        {
+          "level": 10,
+          "ba": 0.23333333333333334,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        }
+      ],
+      "cnn-shift": [
+        {
+          "level": 0,
+          "ba": 0.20833333333333331,
+          "matrix": [
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              6,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        },
+        {
+          "level": 5,
+          "ba": 0.23333333333333334,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              3,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 2.500000000000002
+        },
+        {
+          "level": 10,
+          "ba": 0.23333333333333334,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              3,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 2.500000000000002
+        }
+      ]
+    },
+    "full": {
+      "n": 40,
+      "sources": 39,
+      "hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+      "cnn-plain": [
+        {
+          "level": 0,
+          "ba": 0.22499999999999998,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              7,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        },
+        {
+          "level": 5,
+          "ba": 0.22499999999999998,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              7,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        },
+        {
+          "level": 10,
+          "ba": 0.22499999999999998,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              7,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        }
+      ],
+      "cnn-shift": [
+        {
+          "level": 0,
+          "ba": 0.2,
+          "matrix": [
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              7,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 0.0
+        },
+        {
+          "level": 5,
+          "ba": 0.25,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 4.999999999999999
+        },
+        {
+          "level": 10,
+          "ba": 0.22499999999999998,
+          "matrix": [
+            [
+              6,
+              4,
+              0,
+              0
+            ],
+            [
+              7,
+              3,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              0
+            ]
+          ],
+          "change_pp": 2.4999999999999964
+        }
+      ]
+    },
+    "delta_pp": 0.0,
+    "clean_pp": -2.500000000000002,
+    "cropped_counts": [
+      0,
+      0,
+      1
+    ],
+    "example": "Abyssinian_10, +5%: Abyssinian → Bengal."
+  },
+  "files": {
+    "atlas.csv": "0e7efa220a6ab48b5e84dbc1961b2a4266b3ffa980bd3c816ebdec913ce17046",
+    "history.csv": "c0eb16625f781ab971a2f8f086ce788c62e139e69f59977539451fd8505eef65",
+    "learning.png": "7cb4ce1f434a3a34099042cdde7b9e6d3337b88e7360253d0e12a16ad656aa74",
+    "overfit.csv": "5a3292926e5dd581f1911af676214ea6378939b66466c01346bdaad2cddbe78c",
+    "predictions.csv": "a54cca0a5319bf2fc75e123c46069010168050c004e829a7f0ada14dd88c5148",
+    "robustness.png": "19b0f6c9bd57d5fc1b73178095ef5358189b64bad328b22f1899db344f97b8ee",
+    "schedule.json": "b3858b87761ccc22e8fcd63760d48fc71bebfbc472533ecddcada362cc5301c8"
+  },
+  "checkpoints": {
+    "cnn-plain.pt": "249c26ece76b6d1888ca9a9165a73e55d783a37be88b8bbc06c8683ebfc199fe",
+    "cnn-shift.pt": "c6179a8b0cc7a479f1f4fa139847d9ffe283805edad1932455f1b66ff0d12de2",
+    "initial.pt": "3401fec4e9ec41f5d088dd41e94d757a836eda67cd6679ac031ac8ee3b115f62"
+  },
+  "card_sha256": "38bba19e6d6f3fe67daf3dac7718f969929e866e4799cd3f3eab99970a102ace"
+}

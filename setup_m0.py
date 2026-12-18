@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
-import venv 
+import venv
 
 root = Path(__file__).resolve().parent
 env = root/".venv"
