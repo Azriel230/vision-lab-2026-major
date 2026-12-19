@@ -46,3 +46,18 @@ python -m work.scripts.m2 review --archive work/M2_review.zip
 ```
 
 До plan прочитайте прогноз в work/configs/m2.json. Команда фиксирует конфигурацию и manifest. Сохраните исходный каталог для истории, повторяйте опыт в новой копии с M0. После run выберите ядро .venv, выполните все ячейки отчёта и сохраните его. Проверьте происхождение измерений в первой ячейке. В комплекте с reference команда `python -m work.scripts.m2 reference` проверяет контрольный пример. Для проверки архива результатов или примера достаточно Python без ML-пакетов. Веса остаются в work/checkpoints/m2 и для пересчёта метрик не требуются.
+
+## M3 · SIFT и восстановление геометрии
+
+После M0 в активной .venv из корня выполните
+
+```bash
+python -m unittest work.tests.test_m3 -v
+python -m work.scripts.m3 plan
+python -m work.scripts.m3 run
+python -m work.scripts.m3 verify
+python -m work.scripts.m3 pack
+python -m work.scripts.m3 review --archive work/M3_review.zip
+```
+
+Проверьте прогноз в work/configs/m3.json до plan. Для запуска нужны manifest, результаты M0 и исходные фотографии. M1, M2 и GPU не требуются. Запуск фиксирует выбор порога до validation. Для нового опыта сохраните старый проект и используйте свежую копию с M0. Выполните все ячейки [отчёта](work/notebooks/M3.ipynb) и сохраните результаты. В комплекте с reference встроенный пример проверяется командой `python -m work.scripts.m3 reference`. Команды review и reference обходятся стандартной библиотекой Python 3.12.
