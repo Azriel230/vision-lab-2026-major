@@ -1,0 +1,1817 @@
+{
+  "config": {
+    "seed": 17,
+    "C": [
+      0.1,
+      1,
+      10
+    ],
+    "max_iter": 1000,
+    "eps": 1e-05,
+    "forecast": "Ожидаем преимущество HOG-lite примерно на 5 п.п. по средней balanced accuracy при яркости ×0,7 и ×1,3. Внутри блока общий масштаб градиента частично сокращается.",
+    "revision": "При разности ≤0 п.п. проверим, не перевешивают ли потеря цвета и насыщение пикселей пользу нормировки."
+  },
+  "started": "2026-12-19T17:03:03+00:00",
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "versions": {
+    "numpy": "2.5.4",
+    "sklearn": "1.10.0",
+    "skimage": "0.26.0",
+    "opencv": "5.1.0",
+    "pillow": "12.3.0"
+  },
+  "models": {
+    "pixels16": {
+      "C": 10,
+      "ba": 0.3,
+      "seconds": 0.015290700001060031,
+      "iterations": 60,
+      "extract_ms": 0.3769,
+      "inference_ms": 0.5538000000000001,
+      "dimension": 768,
+      "train_seconds": 0.07001209999725688,
+      "parameters": 3076,
+      "bytes": 31903,
+      "sha256": "969b99701c305e97e0f564b36d30593b63b8881c3e3be62729b6a4b40c0d44a5"
+    },
+    "HOG-lite": {
+      "C": 1,
+      "ba": 0.42500000000000004,
+      "seconds": 0.008733900001971051,
+      "iterations": 14,
+      "extract_ms": 0.69655,
+      "inference_ms": 0.8853,
+      "dimension": 1764,
+      "train_seconds": 0.030823300003248733,
+      "parameters": 7060,
+      "bytes": 99958,
+      "sha256": "0df3e58784623e12d0c9bb969e97a5450a0a87e94d1d6a0b09021f238bb7e760"
+    }
+  },
+  "train": 120,
+  "validation": 40,
+  "scores": {
+    "rows": [
+      {
+        "method": "pixels16",
+        "transform": "clean",
+        "level": 0,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "clean",
+        "level": 0,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.42500000000000004,
+        "clean": 0.42500000000000004,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            4,
+            1,
+            3,
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "clean",
+        "level": 0,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "clean",
+        "level": 0,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.42500000000000004,
+        "clean": 0.42500000000000004,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            4,
+            1,
+            3,
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "brightness",
+        "level": 0.7,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.225,
+        "clean": 0.3,
+        "delta_pp": -7.499999999999998,
+        "matrix": [
+          [
+            2,
+            2,
+            6,
+            0
+          ],
+          [
+            1,
+            2,
+            5,
+            2
+          ],
+          [
+            0,
+            4,
+            1,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "brightness",
+        "level": 0.7,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.475,
+        "clean": 0.42500000000000004,
+        "delta_pp": 4.999999999999993,
+        "matrix": [
+          [
+            6,
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "brightness",
+        "level": 0.7,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.225,
+        "clean": 0.3,
+        "delta_pp": -7.499999999999998,
+        "matrix": [
+          [
+            2,
+            2,
+            6,
+            0
+          ],
+          [
+            1,
+            2,
+            5,
+            2
+          ],
+          [
+            0,
+            4,
+            1,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "brightness",
+        "level": 0.7,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.475,
+        "clean": 0.42500000000000004,
+        "delta_pp": 4.999999999999993,
+        "matrix": [
+          [
+            6,
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "brightness",
+        "level": 1.3,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.275,
+        "clean": 0.3,
+        "delta_pp": -2.4999999999999964,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            0,
+            3
+          ],
+          [
+            0,
+            6,
+            0,
+            4
+          ],
+          [
+            2,
+            3,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "brightness",
+        "level": 1.3,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.475,
+        "clean": 0.42500000000000004,
+        "delta_pp": 4.999999999999993,
+        "matrix": [
+          [
+            6,
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            2,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "brightness",
+        "level": 1.3,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.275,
+        "clean": 0.3,
+        "delta_pp": -2.4999999999999964,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            0,
+            3
+          ],
+          [
+            0,
+            6,
+            0,
+            4
+          ],
+          [
+            2,
+            3,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "brightness",
+        "level": 1.3,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.475,
+        "clean": 0.42500000000000004,
+        "delta_pp": 4.999999999999993,
+        "matrix": [
+          [
+            6,
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            5,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            2,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "rotate",
+        "level": 10,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            4,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            0,
+            3
+          ],
+          [
+            1,
+            4,
+            0,
+            5
+          ],
+          [
+            3,
+            0,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "rotate",
+        "level": 10,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.425,
+        "clean": 0.42500000000000004,
+        "delta_pp": -5.551115123125783e-15,
+        "matrix": [
+          [
+            7,
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            0,
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "rotate",
+        "level": 10,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            4,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            0,
+            3
+          ],
+          [
+            1,
+            4,
+            0,
+            5
+          ],
+          [
+            3,
+            0,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "rotate",
+        "level": 10,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.425,
+        "clean": 0.42500000000000004,
+        "delta_pp": -5.551115123125783e-15,
+        "matrix": [
+          [
+            7,
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            0,
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "rotate",
+        "level": 20,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.275,
+        "clean": 0.3,
+        "delta_pp": -2.4999999999999964,
+        "matrix": [
+          [
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            4
+          ],
+          [
+            1,
+            4,
+            0,
+            5
+          ],
+          [
+            2,
+            0,
+            2,
+            6
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "rotate",
+        "level": 20,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.42500000000000004,
+        "delta_pp": -12.500000000000005,
+        "matrix": [
+          [
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            3,
+            3,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            4,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "rotate",
+        "level": 20,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.275,
+        "clean": 0.3,
+        "delta_pp": -2.4999999999999964,
+        "matrix": [
+          [
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            4
+          ],
+          [
+            1,
+            4,
+            0,
+            5
+          ],
+          [
+            2,
+            0,
+            2,
+            6
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "rotate",
+        "level": 20,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.42500000000000004,
+        "delta_pp": -12.500000000000005,
+        "matrix": [
+          [
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            3,
+            3,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            4,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "blur",
+        "level": 0.5,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "blur",
+        "level": 0.5,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.4,
+        "clean": 0.42500000000000004,
+        "delta_pp": -2.500000000000002,
+        "matrix": [
+          [
+            4,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "blur",
+        "level": 0.5,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "blur",
+        "level": 0.5,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.4,
+        "clean": 0.42500000000000004,
+        "delta_pp": -2.500000000000002,
+        "matrix": [
+          [
+            4,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "blur",
+        "level": 1.0,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "blur",
+        "level": 1.0,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.35,
+        "clean": 0.42500000000000004,
+        "delta_pp": -7.500000000000007,
+        "matrix": [
+          [
+            4,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "blur",
+        "level": 1.0,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "blur",
+        "level": 1.0,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.35,
+        "clean": 0.42500000000000004,
+        "delta_pp": -7.500000000000007,
+        "matrix": [
+          [
+            4,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "shift",
+        "level": 5,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.425,
+        "clean": 0.3,
+        "delta_pp": 12.5,
+        "matrix": [
+          [
+            6,
+            2,
+            2,
+            0
+          ],
+          [
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            7
+          ],
+          [
+            1,
+            2,
+            0,
+            7
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "shift",
+        "level": 5,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.55,
+        "clean": 0.42500000000000004,
+        "delta_pp": 12.5,
+        "matrix": [
+          [
+            8,
+            0,
+            2,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            5,
+            2
+          ],
+          [
+            1,
+            2,
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "shift",
+        "level": 5,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.425,
+        "clean": 0.3,
+        "delta_pp": 12.5,
+        "matrix": [
+          [
+            6,
+            2,
+            2,
+            0
+          ],
+          [
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            7
+          ],
+          [
+            1,
+            2,
+            0,
+            7
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "shift",
+        "level": 5,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.55,
+        "clean": 0.42500000000000004,
+        "delta_pp": 12.5,
+        "matrix": [
+          [
+            8,
+            0,
+            2,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            5,
+            2
+          ],
+          [
+            1,
+            2,
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "shift",
+        "level": 10,
+        "scope": "eligible",
+        "n": 39,
+        "n_sources": 38,
+        "excluded": 0.025000000000000022,
+        "subset_hash": "b394768b095ce061d5af946494ebdf435d3412ebe9725064b82d936b458ab98d",
+        "ba": 0.35277777777777775,
+        "clean": 0.30833333333333335,
+        "delta_pp": 4.444444444444439,
+        "matrix": [
+          [
+            7,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            1,
+            0,
+            7
+          ],
+          [
+            1,
+            2,
+            1,
+            6
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "shift",
+        "level": 10,
+        "scope": "eligible",
+        "n": 39,
+        "n_sources": 38,
+        "excluded": 0.025000000000000022,
+        "subset_hash": "b394768b095ce061d5af946494ebdf435d3412ebe9725064b82d936b458ab98d",
+        "ba": 0.3833333333333333,
+        "clean": 0.4083333333333333,
+        "delta_pp": -2.500000000000002,
+        "matrix": [
+          [
+            6,
+            0,
+            3,
+            1
+          ],
+          [
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            5,
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            1,
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "shift",
+        "level": 10,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.025000000000000022,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.35,
+        "clean": 0.3,
+        "delta_pp": 4.999999999999999,
+        "matrix": [
+          [
+            7,
+            1,
+            2,
+            0
+          ],
+          [
+            3,
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            1,
+            0,
+            7
+          ],
+          [
+            1,
+            2,
+            1,
+            6
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "shift",
+        "level": 10,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.025000000000000022,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.375,
+        "clean": 0.42500000000000004,
+        "delta_pp": -5.000000000000004,
+        "matrix": [
+          [
+            6,
+            0,
+            3,
+            1
+          ],
+          [
+            5,
+            3,
+            2,
+            0
+          ],
+          [
+            5,
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            1,
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "noise",
+        "level": 0.03,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "noise",
+        "level": 0.03,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.425,
+        "clean": 0.42500000000000004,
+        "delta_pp": -5.551115123125783e-15,
+        "matrix": [
+          [
+            5,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "noise",
+        "level": 0.03,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "noise",
+        "level": 0.03,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.425,
+        "clean": 0.42500000000000004,
+        "delta_pp": -5.551115123125783e-15,
+        "matrix": [
+          [
+            5,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "noise",
+        "level": 0.08,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "noise",
+        "level": 0.08,
+        "scope": "eligible",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.4,
+        "clean": 0.42500000000000004,
+        "delta_pp": -2.500000000000002,
+        "matrix": [
+          [
+            4,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "pixels16",
+        "transform": "noise",
+        "level": 0.08,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.3,
+        "clean": 0.3,
+        "delta_pp": 0.0,
+        "matrix": [
+          [
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            3,
+            2,
+            3
+          ],
+          [
+            0,
+            5,
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "method": "HOG-lite",
+        "transform": "noise",
+        "level": 0.08,
+        "scope": "full",
+        "n": 40,
+        "n_sources": 39,
+        "excluded": 0.0,
+        "subset_hash": "2f73bbfe518705a39e24647fe2c211eb8488c029c00643c7555c692fa3795788",
+        "ba": 0.4,
+        "clean": 0.42500000000000004,
+        "delta_pp": -2.500000000000002,
+        "matrix": [
+          [
+            4,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            2,
+            2,
+            5
+          ]
+        ]
+      }
+    ],
+    "brightness": [
+      0.25,
+      0.475
+    ],
+    "difference_pp": 22.499999999999996,
+    "examples": {
+      "win": {
+        "image_id": "Abyssinian_125",
+        "transform": "clean",
+        "level": 0,
+        "true": 0,
+        "pixels": 1,
+        "hog": 0
+      },
+      "loss": {
+        "image_id": "Abyssinian_150",
+        "transform": "clean",
+        "level": 0,
+        "true": 0,
+        "pixels": 0,
+        "hog": 2
+      }
+    },
+    "counts": {
+      "win": 121,
+      "loss": 71
+    }
+  },
+  "seconds": 4.02258989999973,
+  "manifest": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "before": "ce3733328ba72ac522d0faea64f1fe2085d975f4f0da6ad653c3e3fd98dee744",
+  "files": {
+    "predictions.csv": "3ee35013fd39be790e5eb507ce4585a6e76d379e8252e04f96a0ca1e7fb896c8",
+    "grid.csv": "50d1ebf02549e312dff9b274573ea7185581ce447549fe1b75e65c4f607b13e9",
+    "atlas.csv": "8f18711053b81e9f26ccc599e0c45bae554ed0f31e90987b2d003b19de96e59d",
+    "features.csv": "f17b2a17b677ff5857e19db54b30f54f26afcc11789646b3bb622c746063609d",
+    "library.csv": "222ee4326fbd7be1d4aabfc056fc94a1b3f56211e1d472223cee94d2f397fc83",
+    "controls.csv": "89fc3f61907b3249f95b97d93fc0e19d1f60133c5dfda4ff25f07ba6c872b00a",
+    "edges.png": "e51304fb36fd20babf40f74c12b7ad79762f50f6833a73ebf1f0e0c28abb9a88",
+    "examples.png": "8b8edf4bab98d1ed4490a48da96dd7e67b4bd4c20d2f4dbd6f881417c7f37baa",
+    "geometry.png": "b343b439a1ed4b63653fc8bf4458bebfb170c45e0012c3fa59273d220d507032",
+    "accuracy.png": "39b4bf77ba909d791e4c013c8bfafbe3d69bab79b2b7e0cb4cb88803bae46cb9"
+  },
+  "card": "65ee8a25ad4b851e322ed900c67d426e3df8bafe65a79bd2a10b08e9ac9b4df7"
+}

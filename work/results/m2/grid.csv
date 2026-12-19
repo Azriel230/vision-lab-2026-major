@@ -1,0 +1,7 @@
+method,split,transform,C,ba,seconds,iterations
+pixels16,validation,clean,0.1,0.275,0.03164159999869298,86
+pixels16,validation,clean,1,0.275,0.02307979999750387,88
+pixels16,validation,clean,10,0.3,0.015290700001060031,60
+HOG-lite,validation,clean,0.1,0.4,0.01500550000127987,26
+HOG-lite,validation,clean,1,0.42500000000000004,0.008733900001971051,14
+HOG-lite,validation,clean,10,0.4,0.007083899999997811,10
