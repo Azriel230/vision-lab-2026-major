@@ -1,0 +1,27 @@
+{
+  "ids": [
+    "Abyssinian_10",
+    "Abyssinian_112",
+    "Abyssinian_125",
+    "Abyssinian_139",
+    "Abyssinian_149",
+    "Bengal_10",
+    "Bengal_107",
+    "Bengal_113",
+    "Bengal_118",
+    "Bengal_122",
+    "beagle_10",
+    "beagle_102",
+    "beagle_107",
+    "beagle_135",
+    "beagle_14",
+    "pug_101",
+    "pug_108",
+    "pug_109",
+    "pug_122",
+    "pug_123"
+  ],
+  "manifest": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "config": "11d90c89b292bdb75ac2bc7ce59d55ef1e89a164daac2ff23a521142f2dc637e",
+  "before": "9d022b123b7a29d399c7f9b9647c9f041f2a7140249f56b13d1caa81281bdf99"
+}

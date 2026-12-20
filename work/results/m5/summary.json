@@ -1,0 +1,538 @@
+{
+  "clean": {
+    "LR-ASPP": {
+      "iou": 0.910778218802387,
+      "accuracy": 0.97321831840534,
+      "box_iou": 0.7369062742490747,
+      "detection": {
+        "ap": 0.8800000000000001,
+        "n_gt": 20,
+        "tp": 18,
+        "fp": 2,
+        "fn": 2,
+        "trace": [
+          {
+            "image_id": "Abyssinian_139",
+            "index": 0,
+            "confidence": 0.9696942753699216,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.05,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "pug_123",
+            "index": 0,
+            "confidence": 0.9643036954365211,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.1,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "beagle_10",
+            "index": 0,
+            "confidence": 0.9603472149043267,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.15,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "Bengal_107",
+            "index": 0,
+            "confidence": 0.9578283119722832,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.2,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "beagle_14",
+            "index": 0,
+            "confidence": 0.9554191268610717,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.25,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "Abyssinian_112",
+            "index": 0,
+            "confidence": 0.9532115076148602,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.3,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "beagle_135",
+            "index": 0,
+            "confidence": 0.951077640102995,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.35,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "Bengal_10",
+            "index": 0,
+            "confidence": 0.9484750858961355,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.4,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "beagle_107",
+            "index": 0,
+            "confidence": 0.9382640773961203,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.45,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "Bengal_118",
+            "index": 0,
+            "confidence": 0.9361232797461932,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.5,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "pug_122",
+            "index": 0,
+            "confidence": 0.9309085929228518,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.55,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "pug_101",
+            "index": 0,
+            "confidence": 0.9300983650532375,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.6,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "pug_108",
+            "index": 0,
+            "confidence": 0.9291088394397375,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.65,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "Bengal_122",
+            "index": 0,
+            "confidence": 0.9085623111962013,
+            "matched": 0,
+            "tp": 1,
+            "precision": 1.0,
+            "recall": 0.7,
+            "envelope": 1.0
+          },
+          {
+            "image_id": "beagle_102",
+            "index": 0,
+            "confidence": 0.891664705783013,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.9333333333333333,
+            "recall": 0.7,
+            "envelope": 0.9333333333333333
+          },
+          {
+            "image_id": "Abyssinian_125",
+            "index": 0,
+            "confidence": 0.8910534961259546,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.875,
+            "recall": 0.7,
+            "envelope": 0.9
+          },
+          {
+            "image_id": "Abyssinian_10",
+            "index": 0,
+            "confidence": 0.8801130551087513,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.8823529411764706,
+            "recall": 0.75,
+            "envelope": 0.9
+          },
+          {
+            "image_id": "Abyssinian_149",
+            "index": 0,
+            "confidence": 0.8795109819308173,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.8888888888888888,
+            "recall": 0.8,
+            "envelope": 0.9
+          },
+          {
+            "image_id": "Bengal_113",
+            "index": 0,
+            "confidence": 0.7959429273383768,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.8947368421052632,
+            "recall": 0.85,
+            "envelope": 0.9
+          },
+          {
+            "image_id": "pug_109",
+            "index": 0,
+            "confidence": 0.7870618648027796,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.9,
+            "recall": 0.9,
+            "envelope": 0.9
+          }
+        ]
+      },
+      "empty": 0
+    },
+    "full-frame": {
+      "iou": 0.3114403764373522,
+      "accuracy": 0.3114403764373522,
+      "box_iou": 0.4816993094071167,
+      "detection": {
+        "ap": 0.165,
+        "n_gt": 20,
+        "tp": 8,
+        "fp": 12,
+        "fn": 12,
+        "trace": [
+          {
+            "image_id": "Abyssinian_10",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "envelope": 0.5
+          },
+          {
+            "image_id": "Abyssinian_112",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.5,
+            "recall": 0.05,
+            "envelope": 0.5
+          },
+          {
+            "image_id": "Abyssinian_125",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.3333333333333333,
+            "recall": 0.05,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "Abyssinian_139",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.25,
+            "recall": 0.05,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "Abyssinian_149",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.4,
+            "recall": 0.1,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "Bengal_10",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.3333333333333333,
+            "recall": 0.1,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "Bengal_107",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.2857142857142857,
+            "recall": 0.1,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "Bengal_113",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.25,
+            "recall": 0.1,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "Bengal_118",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.2222222222222222,
+            "recall": 0.1,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "Bengal_122",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.3,
+            "recall": 0.15,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "beagle_10",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.36363636363636365,
+            "recall": 0.2,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "beagle_102",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.3333333333333333,
+            "recall": 0.2,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "beagle_107",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.3076923076923077,
+            "recall": 0.2,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "beagle_135",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.35714285714285715,
+            "recall": 0.25,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "beagle_14",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.4,
+            "recall": 0.3,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "pug_101",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.375,
+            "recall": 0.3,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "pug_108",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.35294117647058826,
+            "recall": 0.3,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "pug_109",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": null,
+            "tp": 0,
+            "precision": 0.3333333333333333,
+            "recall": 0.3,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "pug_122",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.3684210526315789,
+            "recall": 0.35,
+            "envelope": 0.4
+          },
+          {
+            "image_id": "pug_123",
+            "index": 0,
+            "confidence": 1.0,
+            "matched": 0,
+            "tp": 1,
+            "precision": 0.4,
+            "recall": 0.4,
+            "envelope": 0.4
+          }
+        ]
+      },
+      "empty": 0
+    }
+  },
+  "geometry": [
+    {
+      "method": "LR-ASPP",
+      "level": 5,
+      "scope": "eligible",
+      "n": 20,
+      "excluded": 0.0,
+      "agreement": 0.9634080521490763,
+      "quality": 0.9158906821293868,
+      "transported": 0.9123202024545164,
+      "delta_pp": 0.35704796748704415,
+      "accuracy": 0.9727928036094206
+    },
+    {
+      "method": "LR-ASPP",
+      "level": 5,
+      "scope": "full",
+      "n": 20,
+      "excluded": 0.0,
+      "agreement": 0.9634080521490763,
+      "quality": 0.9158906821293868,
+      "transported": 0.9123202024545164,
+      "delta_pp": 0.35704796748704415,
+      "accuracy": 0.9727928036094206
+    },
+    {
+      "method": "full-frame",
+      "level": 5,
+      "scope": "eligible",
+      "n": 20,
+      "excluded": 0.0,
+      "agreement": 1.0,
+      "quality": 0.3262145174883795,
+      "transported": 0.3262145174883795,
+      "delta_pp": 0.0,
+      "accuracy": 0.3262145174883795
+    },
+    {
+      "method": "full-frame",
+      "level": 5,
+      "scope": "full",
+      "n": 20,
+      "excluded": 0.0,
+      "agreement": 1.0,
+      "quality": 0.3262145174883795,
+      "transported": 0.3262145174883795,
+      "delta_pp": 0.0,
+      "accuracy": 0.3262145174883795
+    },
+    {
+      "method": "LR-ASPP",
+      "level": 10,
+      "scope": "eligible",
+      "n": 19,
+      "excluded": 0.05,
+      "agreement": 0.960817588832729,
+      "quality": 0.9019278587759624,
+      "transported": 0.9080303552567358,
+      "delta_pp": -0.6102496480773509,
+      "accuracy": 0.9656111873575244
+    },
+    {
+      "method": "LR-ASPP",
+      "level": 10,
+      "scope": "full",
+      "n": 20,
+      "excluded": 0.05,
+      "agreement": 0.9620126854278156,
+      "quality": 0.9061085311425243,
+      "transported": 0.912575057291249,
+      "delta_pp": -0.646652614872465,
+      "accuracy": 0.9669834939936837
+    },
+    {
+      "method": "full-frame",
+      "level": 10,
+      "scope": "eligible",
+      "n": 19,
+      "excluded": 0.05,
+      "agreement": 1.0,
+      "quality": 0.3342792416316857,
+      "transported": 0.3342792416316857,
+      "delta_pp": 0.0,
+      "accuracy": 0.3342792416316857
+    },
+    {
+      "method": "full-frame",
+      "level": 10,
+      "scope": "full",
+      "n": 20,
+      "excluded": 0.05,
+      "agreement": 1.0,
+      "quality": 0.3415279878678654,
+      "transported": 0.3415279878678654,
+      "delta_pp": 0.0,
+      "accuracy": 0.3415279878678654
+    }
+  ],
+  "examples": [
+    "Abyssinian_10",
+    "Bengal_118",
+    "beagle_107",
+    "pug_109"
+  ]
+}

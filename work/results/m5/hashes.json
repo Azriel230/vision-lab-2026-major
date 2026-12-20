@@ -1,0 +1,19 @@
+{
+  "configs/m5.json": "11d90c89b292bdb75ac2bc7ce59d55ef1e89a164daac2ff23a521142f2dc637e",
+  "reports/M5_BEFORE.md": "9d022b123b7a29d399c7f9b9647c9f041f2a7140249f56b13d1caa81281bdf99",
+  "reports/M5_EXPERIMENT_CARD.md": "cb59f96cb254525b4b31babc69f1a6ea8875d5142e7a2a473ccb931ddd2a1e5a",
+  "manifests/manifest.csv": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "manifests/manifest.json": "264770b0f21ba768efd94e4e9ad4c00d402e7f51a4701273110336ba7158fff0",
+  "results/m5/plan.json": "c6496e2ec9987cffa737c91074eeac88415d16943b2e2713ee6310c28ec78b79",
+  "results/m5/run.json": "90e482f5023b1016c59311218e9314b1148f03b3079c1493598b387971b01c4c",
+  "results/m5/masks.npz": "2cc9247d779450754e1e2e50d34166dfb99eef93b551281952b83e64970fa574",
+  "results/m5/summary.json": "b5b977fc241f8ba103e4b4a5f44e4fdac2687e03f8f7194738f6257bc81f8ba4",
+  "results/m5/images.csv": "4d7763bd0633afb5c7653bb922f170315c47c1ae941c9d6768451788ec8c427b",
+  "results/m5/shifts.csv": "704ff4d80333f9e8b2a1cc809e5243c2b23e1022a2f488d258657ad0adb6268a",
+  "results/m5/candidates.json": "3017a9cea96a1d5be769ae1fd292a792167da182cab02f37ac4c7f31764b7d23",
+  "results/m5/atlas.csv": "7d529c70da6dfbf59a81247b82331fb7ada11f0f4d4278ba6285fd4d484e0b5e",
+  "results/m5/panels.png": "cf05ee2e879c0e29c94364fbecc987f1cc3d722c78120e025cc3c9e7f7a8bb1f",
+  "results/m5/geometry.png": "d634f5284b294d7b70afdfb7430f73c4004714ddb559d6f06571dc19f2c5d5e2",
+  "results/m5/nms.png": "81feb6d9db993cde893c7713a5c1c612866e9416a67c9ba8b6d472257328c2d6",
+  "results/m5/pr.png": "3e4c285978ee4c6bcabc2103bd7e4a46b204c5fbf2cebd51cf2634739d42601c"
+}

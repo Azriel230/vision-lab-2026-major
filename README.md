@@ -79,3 +79,18 @@ python -m work.scripts.m4 review --archive work/M4_review.zip
 До plan согласуйте прогноз и параметры в work/configs/m4.json. Первый run загружает frozen openai/clip-vit-base-patch32 с Hugging Face. Доступны --device cpu, --device cuda, --clip-dir с локальной папкой оригинальной модели в формате pytorch_model.bin. По умолчанию используется CUDA, если она доступна. Признаки CLIP кэшируются в work/cache/m4. Для нового запуска сохраните предыдущий результат в отдельном проекте. Исправив сбой загрузки до окончания эксперимента, повторите run с прежним планом.
 
 Выполните и сохраните [ноутбук M4](work/notebooks/M4.ipynb). Для проверки результатов хватает Python и NumPy. Команда `python -m work.scripts.m4 reference` проверяет поставляемый пример. Архив проверки включает массивы и таблицы, обученные веса и пробы хранятся отдельно в work/checkpoints/m4. Сценарий ограничен validation, test остаётся закрытым до финального протокола.
+
+## M5 · Сегментация и локализация
+
+Из корня в среде M0 с совместимыми torch и torchvision. Нужны завершённый M0, исходные фото и trimap. Модели M1–M4 не нужны. До plan согласуйте прогноз в work/configs/m5.json.
+
+```bash
+python -m unittest work.tests.test_m5 -v
+python -m work.scripts.m5 plan
+python -m work.scripts.m5 run
+python -m work.scripts.m5 verify
+python -m work.scripts.m5 pack
+python -m work.scripts.m5 review --archive work/M5_review.zip
+```
+
+Первый запуск загружает официальные веса сегментации torchvision. Для run доступны --device cpu и --device cuda, автоматически выбирается CUDA при наличии. Сохраните предыдущий опыт отдельно перед повторением. Завершив расчёт, выполните все ячейки [отчёта](work/notebooks/M5.ipynb) и сохраните его. Для проверки встроенного примера в комплекте выполните `python -m work.scripts.m5 reference`. Для reference и review достаточно Python 3.12 и NumPy. Массив masks.npz хранит GT, бинарные маски и вероятности на предсказанном foreground для проверки результатов без весов.
