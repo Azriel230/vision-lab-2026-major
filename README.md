@@ -109,3 +109,18 @@ python -m work.scripts.m6 review --archive work/M6_review.zip
 ```
 
 Перезапустите ядро и выполните все ячейки [отчёта](work/notebooks/M6.ipynb), сохраните вывод. Для сверки комплектного примера без собственного запуска доступна команда `python -m work.scripts.m6 reference`. Для пересчёта из inputs.npz достаточно NumPy. Повторный опыт выполняйте в отдельной копии проекта.
+
+## M7 · PCA, VAE и GAN
+
+Для обучения нужны выполненный M0 compact, фотографии Pet в work/data/oxford-iiit-pet, NumPy, Pillow, scikit-learn, Matplotlib и PyTorch. Запуск на CPU из корня проекта. Проверьте прогноз в work/configs/m7.json до plan.
+
+```bash
+python -m unittest work.tests.test_m7 -v
+python -m work.scripts.m7 plan
+python -m work.scripts.m7 run
+python -m work.scripts.m7 verify
+python -m work.scripts.m7 pack
+python -m work.scripts.m7 review --archive work/M7_review.zip
+```
+
+Перезапустите ядро и выполните [отчёт](work/notebooks/M7.ipynb) целиком, сохраните результаты. Для проверки комплектного запуска без исходных фотографий используйте `python -m work.scripts.m7 reference`. Для новой серии используйте чистую копию с M0. Параметры сетей сохраняются локально в work/checkpoints/m7. Пересчёт метрик использует только сохранённые массивы без загрузки весов.
