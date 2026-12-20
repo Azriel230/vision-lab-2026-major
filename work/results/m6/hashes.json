@@ -1,0 +1,14 @@
+{
+  "configs/m6.json": "76efce60cb541b4fe3fcb21e27f4a242e884024a37fdc2c58e065d392212f51c",
+  "reports/M6_BEFORE.md": "0edb8fa0ff985b28c103c96b6db7e96018e947bb497a94ce647cbc99be47cfa5",
+  "reports/M6_EXPERIMENT_CARD.md": "b5d88ffa0f4dbcfe5e98dea567b7a520418a206b14557baff374ba08b8fe82a2",
+  "results/m6/plan.json": "89a2717aecbe79bf9c5f609ae7e4bd58d212a7369383913c6d52c05cbd2e4085",
+  "results/m6/run.json": "5aee16b66f7468c27179dc0309874f25b650eb7d7a39680dd093c5c5519e761b",
+  "results/m6/summary.json": "33a78c5404fbe5de6a03c5c7cfd8a6a65620e4036c8f1626f077a5f8499a2ec3",
+  "results/m6/checks.csv": "56f38ef0aea9b5a8b8a91586775009fd46d328e13c4661507d1c9aa120d30d63",
+  "results/m6/inputs.npz": "3e766ed2acb1d2e12c90ad690d5cfb58041207f1d54047fa90a4865b69ce4bc3",
+  "results/m6/attention.png": "872af5862a36cd30baf35f0210d4fba7b56794634f63667805b359a0227eebb8",
+  "results/m6/windows.png": "92bd5d02a92147b762acce99b8fa9cfba157ba2166f46149962a94c9931fb078",
+  "results/m6/stft.png": "028268936409130e2ed3434ee609235e611b329dff71168c4ac937083a792f3e",
+  "results/m6/distillation.png": "3ef6377b9e369c14b1dec4c36cbe56097632db9299ea84ffeca238543f19440a"
+}

@@ -1,0 +1,8 @@
+{
+  "start": "2026-12-20T14:29:59.004240+00:00",
+  "inputs": "3e766ed2acb1d2e12c90ad690d5cfb58041207f1d54047fa90a4865b69ce4bc3",
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "device": "CPU"
+}

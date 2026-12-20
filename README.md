@@ -94,3 +94,18 @@ python -m work.scripts.m5 review --archive work/M5_review.zip
 ```
 
 Первый запуск загружает официальные веса сегментации torchvision. Для run доступны --device cpu и --device cuda, автоматически выбирается CUDA при наличии. Сохраните предыдущий опыт отдельно перед повторением. Завершив расчёт, выполните все ячейки [отчёта](work/notebooks/M5.ipynb) и сохраните его. Для проверки встроенного примера в комплекте выполните `python -m work.scripts.m5 reference`. Для reference и review достаточно Python 3.12 и NumPy. Массив masks.npz хранит GT, бинарные маски и вероятности на предсказанном foreground для проверки результатов без весов.
+
+## M6 · Позиции и self-attention
+
+Эксперимент использует CPU, NumPy и Matplotlib. Тест сверки использует PyTorch из окружения M0. Данные и веса генерируются локально. До первого запуска проверьте прогноз в work/configs/m6.json. Из корня проекта выполните
+
+```bash
+python -m unittest work.tests.test_m6 -v
+python -m work.scripts.m6 plan
+python -m work.scripts.m6 run
+python -m work.scripts.m6 verify
+python -m work.scripts.m6 pack
+python -m work.scripts.m6 review --archive work/M6_review.zip
+```
+
+Перезапустите ядро и выполните все ячейки [отчёта](work/notebooks/M6.ipynb), сохраните вывод. Для сверки комплектного примера без собственного запуска доступна команда `python -m work.scripts.m6 reference`. Для пересчёта из inputs.npz достаточно NumPy. Повторный опыт выполняйте в отдельной копии проекта.

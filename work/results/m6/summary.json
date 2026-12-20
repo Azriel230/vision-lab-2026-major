@@ -1,0 +1,278 @@
+{
+  "shapes": {
+    "image": [
+      4,
+      3,
+      64,
+      64
+    ],
+    "patches": [
+      4,
+      64,
+      192
+    ],
+    "embedding": [
+      4,
+      64,
+      64
+    ],
+    "positions": [
+      1,
+      64,
+      64
+    ],
+    "qkv": [
+      4,
+      4,
+      64,
+      16
+    ],
+    "scores": [
+      4,
+      4,
+      64,
+      64
+    ],
+    "concat": [
+      4,
+      64,
+      64
+    ],
+    "output": [
+      4,
+      64,
+      64
+    ],
+    "mean": [
+      4,
+      64
+    ]
+  },
+  "checks": [
+    {
+      "mode": "no-position",
+      "image": "gradient",
+      "token_error": 4.172325134277344e-07,
+      "map_error": 5.587935447692871e-09,
+      "mean_error": 2.384185791015625e-07,
+      "original_error": 0.07280377298593521,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "no-position",
+      "image": "shapes",
+      "token_error": 4.76837158203125e-07,
+      "map_error": 3.725290298461914e-09,
+      "mean_error": 4.172325134277344e-07,
+      "original_error": 0.27787524461746216,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "no-position",
+      "image": "noise",
+      "token_error": 4.76837158203125e-07,
+      "map_error": 5.587935447692871e-09,
+      "mean_error": 2.384185791015625e-07,
+      "original_error": 0.025027811527252197,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "no-position",
+      "image": "constant",
+      "token_error": 0.0,
+      "map_error": 0.0,
+      "mean_error": 0.0,
+      "original_error": 0.0,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "joint",
+      "image": "gradient",
+      "token_error": 5.960464477539062e-07,
+      "map_error": 7.450580596923828e-09,
+      "mean_error": 4.76837158203125e-07,
+      "original_error": 0.2233067750930786,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "joint",
+      "image": "shapes",
+      "token_error": 6.556510925292969e-07,
+      "map_error": 7.450580596923828e-09,
+      "mean_error": 2.980232238769531e-07,
+      "original_error": 0.5322496891021729,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "joint",
+      "image": "noise",
+      "token_error": 5.960464477539062e-07,
+      "map_error": 7.450580596923828e-09,
+      "mean_error": 3.5762786865234375e-07,
+      "original_error": 0.10699313879013062,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "joint",
+      "image": "constant",
+      "token_error": 5.364418029785156e-07,
+      "map_error": 5.587935447692871e-09,
+      "mean_error": 3.5762786865234375e-07,
+      "original_error": 0.0562819242477417,
+      "equivariant": true,
+      "invariant": true,
+      "map_ok": true
+    },
+    {
+      "mode": "content-only",
+      "image": "gradient",
+      "token_error": 0.19136464595794678,
+      "map_error": 0.0377848856151104,
+      "mean_error": 0.11948394775390625,
+      "original_error": 0.20697814226150513,
+      "equivariant": false,
+      "invariant": false,
+      "map_ok": false
+    },
+    {
+      "mode": "content-only",
+      "image": "shapes",
+      "token_error": 0.3319931924343109,
+      "map_error": 0.06220664829015732,
+      "mean_error": 0.0816059410572052,
+      "original_error": 0.3188920021057129,
+      "equivariant": false,
+      "invariant": false,
+      "map_ok": false
+    },
+    {
+      "mode": "content-only",
+      "image": "noise",
+      "token_error": 0.11578041315078735,
+      "map_error": 0.04068243131041527,
+      "mean_error": 0.05049720034003258,
+      "original_error": 0.12262221425771713,
+      "equivariant": false,
+      "invariant": false,
+      "map_ok": false
+    },
+    {
+      "mode": "content-only",
+      "image": "constant",
+      "token_error": 0.05628180503845215,
+      "map_error": 0.02655283734202385,
+      "mean_error": 0.0,
+      "original_error": 0.0,
+      "equivariant": false,
+      "invariant": true,
+      "map_ok": false
+    }
+  ],
+  "nonlinearity": 1.0453240871429443,
+  "memory": [
+    {
+      "patch": 8,
+      "tokens": 64,
+      "per_head": 4096,
+      "entries": 16384,
+      "bytes_fp32": 65536
+    },
+    {
+      "patch": 4,
+      "tokens": 256,
+      "per_head": 65536,
+      "entries": 262144,
+      "bytes_fp32": 1048576
+    },
+    {
+      "patch": 8,
+      "tokens": 65,
+      "per_head": 4225,
+      "entries": 16900,
+      "bytes_fp32": 67600
+    }
+  ],
+  "audio": [
+    {
+      "frequency": 440,
+      "start": 0.1,
+      "peak_hz": 440.0,
+      "center_seconds": 0.29993750787374646,
+      "shape": [
+        201,
+        96
+      ]
+    },
+    {
+      "frequency": 440,
+      "start": 0.3,
+      "peak_hz": 440.0,
+      "center_seconds": 0.49993750787374647,
+      "shape": [
+        201,
+        96
+      ]
+    },
+    {
+      "frequency": 880,
+      "start": 0.1,
+      "peak_hz": 880.0,
+      "center_seconds": 0.2999375460114056,
+      "shape": [
+        201,
+        96
+      ]
+    }
+  ],
+  "distillation": [
+    {
+      "T": 1,
+      "teacher": [
+        0.7179096055401775,
+        0.2641041844977311,
+        0.013148973089827484,
+        0.004837236872264068
+      ],
+      "student": [
+        0.8309526605439514,
+        0.041370696920960154,
+        0.11245721367093256,
+        0.015219428864155931
+      ],
+      "kl": 0.35084402311132307,
+      "scaled": 0.35084402311132307
+    },
+    {
+      "T": 4,
+      "teacher": [
+        0.4109839536767612,
+        0.3200746249532436,
+        0.15119254720903685,
+        0.11774887416095828
+      ],
+      "student": [
+        0.4087009733881603,
+        0.1930566699012625,
+        0.24788967101431633,
+        0.15035268569626095
+      ],
+      "kl": 0.060574219680441015,
+      "scaled": 0.9691875148870562
+    }
+  ],
+  "centered_limit": 1.09375
+}

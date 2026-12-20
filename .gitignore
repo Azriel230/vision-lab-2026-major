@@ -78,3 +78,7 @@ Desktop.ini
 /work/M5_review.zip
 /colleague_m5.zip
 !/work/results/m5/masks.npz
+
+/work/M6_review.zip
+/colleague_m6.zip
+!/work/results/m6/inputs.npz
