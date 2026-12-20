@@ -1,0 +1,9 @@
+image_id,source_id,split,transform,seed
+Abyssinian_100,Abyssinian_100,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,10987898839330606401
+Abyssinian_101,Abyssinian_101,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,15956878440163908063
+Bengal_100,Bengal_100,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,13757772600636679457
+Bengal_101,Bengal_101,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,3280481631177020398
+beagle_105,beagle_105,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,14811934045213529793
+beagle_111,beagle_111,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,11281808250110241998
+pug_10,pug_10,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,5261866893747287971
+pug_105,pug_105_107,train,L-64-bilinear / blur-1-reflect / noise-0.08-x20,10815136750428029375

@@ -124,3 +124,18 @@ python -m work.scripts.m7 review --archive work/M7_review.zip
 ```
 
 Перезапустите ядро и выполните [отчёт](work/notebooks/M7.ipynb) целиком, сохраните результаты. Для проверки комплектного запуска без исходных фотографий используйте `python -m work.scripts.m7 reference`. Для новой серии используйте чистую копию с M0. Параметры сетей сохраняются локально в work/checkpoints/m7. Пересчёт метрик использует только сохранённые массивы без загрузки весов.
+
+## M8 · DDPM и спектральный контроль
+
+Для обучения нужны M0 compact, фотографии Pet в work/data/oxford-iiit-pet, NumPy, SciPy, Pillow, Matplotlib и PyTorch. Для сравнения используется завершённый локальный M7 либо reference/m7 из комплекта. Проверьте прогноз в work/configs/m8.json до планирования. Из корня проекта в среде M0 выполните
+
+```bash
+python -m unittest work.tests.test_m8 -v
+python -m work.scripts.m8 plan
+python -m work.scripts.m8 run
+python -m work.scripts.m8 verify
+python -m work.scripts.m8 pack
+python -m work.scripts.m8 review --archive work/M8_review.zip
+```
+
+Перезапустите ядро, выполните [отчёт](work/notebooks/M8.ipynb) и сохраните вывод. Для проверки комплектного опыта без обучения выполните `python -m work.scripts.m8 reference`. Для пересчёта по arrays.npz нужны NumPy и SciPy. В файле сохранены веса, траектории и исходные миниатюры. Повторную серию начинайте в отдельной копии с M0.

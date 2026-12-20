@@ -1,0 +1,17 @@
+{
+  "config": "94336ebc2ada14f058ecc7422ef2022422e2f735f29725c492ba9f31f3a4d07c",
+  "before": "aae6ec83b0c8c3d032b56dd674acf9343bda0a6fcc7a0b2287f86dfc90056de1",
+  "manifest": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "source": "work",
+  "gan": "a03fe8ad1ed82ce6e809acba8f6799337ddd9d1d61f609f7cf48dff505a193f8",
+  "ids": [
+    "Abyssinian_100",
+    "Abyssinian_101",
+    "Bengal_100",
+    "Bengal_101",
+    "beagle_105",
+    "beagle_111",
+    "pug_10",
+    "pug_105"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "configs/m8.json": "94336ebc2ada14f058ecc7422ef2022422e2f735f29725c492ba9f31f3a4d07c",
+  "reports/M8_BEFORE.md": "aae6ec83b0c8c3d032b56dd674acf9343bda0a6fcc7a0b2287f86dfc90056de1",
+  "reports/M8_EXPERIMENT_CARD.md": "cfcfb0127a3d0a3e145d599d7a15b2c944139a73c731704c0491d69cc3acf184",
+  "manifests/manifest.csv": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "manifests/manifest.json": "264770b0f21ba768efd94e4e9ad4c00d402e7f51a4701273110336ba7158fff0",
+  "results/m8/plan.json": "ead9962bfc8cf7a835bf2d178989f62f0b8a094200d9fa23660570a243729201",
+  "results/m8/run.json": "8f09d1e87b46923f2fc2e832011c0e2290db8bc29399daeea818df4889c7f2a1",
+  "results/m8/arrays.npz": "b331faf90ee67994c001cc7a583937bdd32f80181fd87393ea8c571a05ce101b",
+  "results/m8/summary.json": "b9193bc7a1ee6df7e172339c266002f5aed093195953df3a0069413f3f355004",
+  "results/m8/images.csv": "8bc8e23831ce8de6c073fa4d58998b5fb339c3c328d7ab7006553e46e8fc0fd2",
+  "results/m8/diagnostic.png": "15eb807ea38d9941b42daecad306c0c0fcaf1ce747c75831cb9b5bb82550613a",
+  "results/m8/trajectories.png": "33304d2ea6597df3d0f28e8a09cd73c1316dac3600e274af82ec9878b1458cef",
+  "results/m8/coverage.png": "e03abd5ef28154fe2582f21f743de3076b833681e2eecbc2d69199ab72c54147",
+  "results/m8/spectra.png": "38059aff4fe68805a7ae95f5e0b936a279be0d1eac33eb402d00943405cff28f",
+  "results/m8/tones.png": "f551e812798b71d70f83c01a20c5c434a5bff40b0782622b71e9363980d0a630"
+}
