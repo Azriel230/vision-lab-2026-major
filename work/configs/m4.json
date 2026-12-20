@@ -1,0 +1,9 @@
+{
+ "seed": 17, "epochs": 10, "batch": 32, "lr": 0.001, "tau": 0.2,
+ "shift": 0.05, "brightness": [0.8,1.2], "C": [0.1,1,10],
+ "clip": "openai/clip-vit-base-patch32",
+ "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+ "prompts": ["{breed}", "a photo of a {breed}", "a photo of a {breed}, a type of pet"],
+ "forecast": "Прогнозируем +5 п.п. macro precision@5 на clean у контрастивной CNN относительно случайной. Сдвиги и яркость должны поощрять сопоставление деталей объекта.",
+ "revise": "При разности ≤0 п.п. проверим роль цвета и фона, ложных негативов одной породы и малого числа обновлений."
+}

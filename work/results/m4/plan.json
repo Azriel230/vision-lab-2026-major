@@ -1,0 +1,10 @@
+{
+  "manifest": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "config": "92cbf99bf3edb4fc92eef846194c7dfcbb942141edfe9f9cc1a95ab0272d43f3",
+  "schedule": "b3858b87761ccc22e8fcd63760d48fc71bebfbc472533ecddcada362cc5301c8",
+  "checkpoints": {
+    "initial.pt": "3401fec4e9ec41f5d088dd41e94d757a836eda67cd6679ac031ac8ee3b115f62",
+    "cnn-plain.pt": "249c26ece76b6d1888ca9a9165a73e55d783a37be88b8bbc06c8683ebfc199fe"
+  },
+  "before": "9d68a5d239b0f8191d4aff38d645d91f51287eb487a13f7985ddfd164406b6e8"
+}

@@ -70,3 +70,7 @@ Desktop.ini
 
 /work/M3_review.zip
 /colleague_m3.zip
+/work/M4_review.zip
+/colleague_m4.zip
+# Frozen evaluation arrays needed by M4 verification. Training cache remains private.
+!/work/results/m4/features.npz

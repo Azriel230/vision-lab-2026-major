@@ -61,3 +61,21 @@ python -m work.scripts.m3 review --archive work/M3_review.zip
 ```
 
 Проверьте прогноз в work/configs/m3.json до plan. Для запуска нужны manifest, результаты M0 и исходные фотографии. M1, M2 и GPU не требуются. Запуск фиксирует выбор порога до validation. Для нового опыта сохраните старый проект и используйте свежую копию с M0. Выполните все ячейки [отчёта](work/notebooks/M3.ipynb) и сохраните результаты. В комплекте с reference встроенный пример проверяется командой `python -m work.scripts.m3 reference`. Команды review и reference обходятся стандартной библиотекой Python 3.12.
+
+## M4 · Контрастивное обучение и поиск
+
+Нужны готовые M0 и M1, включая work/checkpoints/m1/initial.pt и cnn-plain.pt, сохранённый порядок train и исходные фотографии. Если данных ещё нет, выполните M0 и M1 по инструкциям выше. M2 и M3 пересчитывать не требуется. В активированной среде Python 3.12 из корня выполните
+
+```bash
+python -m pip install -r work/requirements-m4.txt
+python -m unittest work.tests.test_m4 -v
+python -m work.scripts.m4 plan
+python -m work.scripts.m4 run
+python -m work.scripts.m4 verify
+python -m work.scripts.m4 pack
+python -m work.scripts.m4 review --archive work/M4_review.zip
+```
+
+До plan согласуйте прогноз и параметры в work/configs/m4.json. Первый run загружает frozen openai/clip-vit-base-patch32 с Hugging Face. Доступны --device cpu, --device cuda, --clip-dir с локальной папкой оригинальной модели в формате pytorch_model.bin. По умолчанию используется CUDA, если она доступна. Признаки CLIP кэшируются в work/cache/m4. Для нового запуска сохраните предыдущий результат в отдельном проекте. Исправив сбой загрузки до окончания эксперимента, повторите run с прежним планом.
+
+Выполните и сохраните [ноутбук M4](work/notebooks/M4.ipynb). Для проверки результатов хватает Python и NumPy. Команда `python -m work.scripts.m4 reference` проверяет поставляемый пример. Архив проверки включает массивы и таблицы, обученные веса и пробы хранятся отдельно в work/checkpoints/m4. Сценарий ограничен validation, test остаётся закрытым до финального протокола.

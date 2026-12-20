@@ -1,0 +1,19 @@
+{
+  "configs/m4.json": "92cbf99bf3edb4fc92eef846194c7dfcbb942141edfe9f9cc1a95ab0272d43f3",
+  "manifests/manifest.csv": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "manifests/manifest.json": "264770b0f21ba768efd94e4e9ad4c00d402e7f51a4701273110336ba7158fff0",
+  "reports/M4_BEFORE.md": "9d68a5d239b0f8191d4aff38d645d91f51287eb487a13f7985ddfd164406b6e8",
+  "reports/M4_EXPERIMENT_CARD.md": "ddb1e4bec3964697c415ce6fb922587340cae756b4464641325c2ce83dbf8e17",
+  "results/m4/plan.json": "a3073ea8b8ae53c78026780095dbcc7b55b64ecdde1c3b9e7d05641ae0bf966b",
+  "results/m4/run.json": "5e89eebdddc39a75e13a214bac6431152e74309dac2030110cee75d22863e256",
+  "results/m4/features.npz": "372db68f6b715829f79a68328398eb04afe78e4d8caa95456a0fb8bbdc193fa5",
+  "results/m4/metrics.json": "6600f107ad336ae8af284dfe37ed914739e25fc354c6f1bc12fd20201c13729b",
+  "results/m4/variances.json": "4f1faf2742c3281354d6d8889b516aaa459228c4392bb4d0b97a9a8f2c9a5279",
+  "results/m4/heatmap.png": "0fef5fcb68d4bb2f7287fedfc9acc638ed328d3f3cb460458375dbfb49bd419d",
+  "results/m4/neighbors.png": "f29828296aa6eb3442cea58580160c93980b3a1de162cd00d86362c08daf90b3",
+  "results/m4/curves.png": "dd1d60ac94528ce54b0dcbac809a1292db65e56e0533789eb05283dc02955304",
+  "results/m4/predictions.csv": "e75a50875f79bf78f717c61fdbdff57732547080977f8f57b514c9b1faf19b5e",
+  "results/m4/queries.csv": "8b1864011934947416c61665d706c2e9d0245cab8b35b7fff25fc47bc16c71b5",
+  "results/m4/atlas.csv": "4359ee198136367f3860c3afe274fbf12e68fdb3d628ad8a2fe6b126d719dd63",
+  "results/m4/controls.csv": "416ac8fea8680f3835552621364874d6b8a1d20b3d03df3208100d902b32a1d3"
+}
