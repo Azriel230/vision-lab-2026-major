@@ -1,0 +1,7 @@
+{
+  "seeds":[17,29,43], "batch_size":32, "lr":0.001, "epochs":10, "max_shift_percent":5,
+  "levels":[0,5,10], "retention":0.9, "target_pp":5, "clean_floor_pp":-3,
+  "bootstrap":2000, "bootstrap_seed":2026, "seconds_limit":1200,
+  "atlas_C":{"random":1,"contrastive":1,"pixels16":10,"HOG-lite":1},
+  "prompt":1, "clip_revision":"3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+}

@@ -1,0 +1,19 @@
+{
+  "configs/m9.json": "cdb1841490d0894e087fe1e850ee9834847a8408877da595f6732821d1b02c18",
+  "manifests/manifest.csv": "7a2f2312f5d00a868f81505a6792329f67c81571e8feabadf60ebfc0af73bca9",
+  "manifests/manifest.json": "264770b0f21ba768efd94e4e9ad4c00d402e7f51a4701273110336ba7158fff0",
+  "results/m9/validation/run.json": "dfb2df41f4431551ea2a458cf51b4f11243e162b562d5724fe5202df01f78ecb",
+  "results/m9/validation/order.json": "f22a05e7c033f4911e6684f72af745999a3221d327e1866b86944d31b4f06383",
+  "results/m9/validation/predictions.csv": "8c84e3ee666329aebfcb1fe2bfbdb5ae5bbd3de250a326d18dfe2475e57b86f0",
+  "results/m9/validation/features.npz": "b08b6bd01468c00e50d24eac8b82f9ad8e021152461ae654381f31f0b885e398",
+  "results/m9/validation/atlas.npz": "b4d4f260ab2d79827216f527135d83000b2e73b89460aef8f75b740f85270868",
+  "results/m9/validation/ms.json": "05ca3e9e292efc6a30ea033b951f5035bd7fa574e1a4ad65b666ea2697a06730",
+  "results/m9/validation/summary.json": "28c7f38d281a2fbf1f30e031dc2933904d5b0504fff2233c4ecfcc988927fdbf",
+  "results/m9/validation/detail.json": "31902094839c1ce064d95d6f3cb5df9caa8ecb3164fc595949a2f4eb9f4ca8ab",
+  "results/m9/validation/atlas.json": "1af64b106bc1658b52afad3eb0d950e1b5175a1220b95c00137dc3fbcfc8dd1b",
+  "results/m9/validation/atlas.csv": "978101f41f830ddfc8f4aea35660b08691ffdb5d59dd10d15187f9a9b506f654",
+  "results/m9/validation/intervals.png": "557b346033d74a2eb1bd2e3f1b508d704283d81b052d0b0d3a011f99becd58fe",
+  "results/m9/validation/curves.png": "9ebb2197833c7f3bba30d8319e95bf5b6fd1ffcbdf78a2e2d9d06e4213a3a412",
+  "results/m9/validation/errors.png": "9278a68e202d185272a9cff47314a0f197aa821726cdf73cac5e5a9344cd275f",
+  "results/m9/validation/atlas.png": "4b094107b733149b84da06693dafda42377be2b5a131607836002ef9ec03f331"
+}
